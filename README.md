@@ -1,6 +1,12 @@
 # Shiv Fashion Store
 
-A full-stack fashion e-commerce website developed for a real local fashion business using Next.js, TypeScript, MongoDB, JWT Authentication, and Cloudinary.
+<p align="center">
+  <strong>FULL-STACK FASHION E-COMMERCE</strong>
+</p>
+
+<p align="center">
+  A full-stack fashion e-commerce website developed for a real local fashion business.
+</p>
 
 <p align="center">
   <a href="https://shiv-fashion-store.vercel.app/">Live Demo</a> ·
@@ -26,14 +32,12 @@ Developed for a real local fashion business to support product management, custo
 ## ✨ Features
 
 ### Customer Experience
-
 - Browse fashion products.
 - View individual product details.
 - Responsive shopping experience.
 - Mobile-friendly user interface.
 
 ### Admin Dashboard
-
 - Secure JWT authentication.
 - Dedicated admin dashboard.
 - Add, edit, and delete products.
@@ -41,7 +45,6 @@ Developed for a real local fashion business to support product management, custo
 - Manage customer orders.
 
 ### General
-
 - Responsive design.
 - Modern UI built with Tailwind CSS.
 - Optimized performance.
@@ -51,26 +54,17 @@ Developed for a real local fashion business to support product management, custo
 
 ## 🛠️ Tech Stack
 
-### Frontend
-
-- Next.js
-- React
-- TypeScript
-- Tailwind CSS
-
-### Backend
-
-- Next.js API Routes
-- JWT Authentication
-
-### Database
-
-- MongoDB
-- Mongoose
-
-### Media Storage
-
-- Cloudinary
+| Layer | Technologies |
+|---|---|
+| Framework | Next.js |
+| UI Library | React |
+| Language | TypeScript |
+| Styling | Tailwind CSS |
+| Backend | Next.js API Routes |
+| Authentication | JWT |
+| Database | MongoDB, Mongoose |
+| Media Storage | Cloudinary |
+| Deployment | Vercel |
 
 ## 📁 Project Structure
 
@@ -89,6 +83,8 @@ Shiv-Fashion-Store/
 ## 🚀 Getting Started
 
 ### Prerequisites
+
+Before running the project locally, make sure you have:
 
 - Node.js
 - npm
@@ -130,29 +126,42 @@ CLOUDINARY_API_SECRET=your_api_secret
 Replace the placeholder values with your actual credentials.
 
 **Security Notes:**
-
 - Never commit `.env.local` or real credentials.
 - Keep JWT secrets and Cloudinary API secrets server-side.
 - Use a strong, secure JWT secret.
 
-### 5. Run the Development Server
+### 5. Start the Development Server
 
 ```bash
 npm run dev
 ```
 
-Open the application:
+Open http://localhost:3000 in your browser.
 
-http://localhost:3000
+## ⚙️ Available Scripts
 
-## 🌐 Deployment
+The following commands are documented for the project:
 
-The application is deployed on Vercel.
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+
+Other scripts should be checked in `package.json` before being documented.
+
+## 🏗️ Production Deployment
+
+The application is deployed on **Vercel**.
 
 **Live Website:**  
 https://shiv-fashion-store.vercel.app/
 
-For deployment, configure the required environment variables in your hosting platform before building and deploying the application.
+For deployment:
+
+1. Import the GitHub repository into Vercel.
+2. Configure the required environment variables.
+3. Verify MongoDB and Cloudinary credentials.
+4. Build and deploy the application.
+5. Test the live website and admin functionality.
 
 ## 📚 Key Learnings
 
@@ -180,7 +189,7 @@ Potential enhancements for future versions include:
 - Email notifications.
 - Analytics dashboard.
 
-These are planned improvements and are not part of the currently documented feature set.
+These are potential improvements and are not part of the currently documented feature set.
 
 ## 📫 Contact
 
@@ -191,6 +200,4 @@ These are planned improvements and are not part of the currently documented feat
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License. See the `LICENSE` file for details.
+Developed as a client project with a focus on practical business requirements and full-stack development.
